@@ -1,0 +1,31 @@
+{
+  "greeting": "你好啊~",
+  "name": "王星懿",
+  "greetingText": "很庆幸能在最美丽的年华遇见最美丽的你",
+  "wishText": "朱颜长似，头上花枝，岁岁年年。愿君青丝不老，岁岁皆欢。",
+  "imagePath": "img/lydia2.png",
+  "text1": "今天是你的生日欸!!!",
+  "textInChatBox": "非常非常非常诚挚的祝你生日快乐！！！",
+  "sendButtonLabel": "发送",
+  "text2": "我想做点有意思的事儿（其实是有点闲）",
+  "text3": "我认真的想了想",
+  "text4": "我认识到，我可以做一些",
+  "text4Adjective": "特殊的事情",
+  "text5Entry": "因为嘛~",
+  "text5Content": "这似乎会很有趣",
+  "smiley": ":)",
+  "bigTextPart1": "所",
+  "bigTextPart2": "以",
+  "wishHeading": "生日快乐哟!",
+  "outroText": "我希望你喜欢这个小小的惊喜!",
+  "replayText": "如果你喜欢的话，可以再看一次哦!或者……",
+  "outroSmiley": ":)",
+  "music": "./music/bgMusic.mp3",
+  "fonts": [
+    {
+      "name": "",
+      "path": "https://fonts.googleapis.com/css?family=Ma+Shan+Zheng&display=swap"
+    }
+  ]
+}
+
